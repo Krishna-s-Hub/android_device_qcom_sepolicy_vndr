@@ -61,7 +61,8 @@
 /dev/fastrpc-adsp                               u:object_r:vendor_qdsp_device:s0
 /dev/fastrpc-cdsp                               u:object_r:vendor_qdsp_device:s0
 /dev/fastrpc-sdsp                               u:object_r:vendor_qdsp_device:s0
-/dev/adsprpc-smd-secure                         u:object_r:vendor_xdsp_device:s0
+# A pattern rather than a plain path, so that vendor/oplus/camera can relabel the node.
+/dev/adsprpc-smd-secur[e]                       u:object_r:vendor_xdsp_device:s0
 /dev/sdsprpc-smd                                u:object_r:vendor_dsp_device:s0
 /dev/fastrpc-adsp-secure                        u:object_r:vendor_xdsp_device:s0
 /dev/fastrpc-cdsp-secure                        u:object_r:vendor_xdsp_device:s0
